@@ -28,7 +28,7 @@ jobs:
             "appName": "Fharid Rmx",
             "webDir": "www",
             "server": {
-              "url": "https://fharidrmx47.github.io/Player/"
+              "url": "https://fharidrmx47.github.io/test/"
             }
           }
           EOF
